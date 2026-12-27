@@ -45,7 +45,6 @@ h1{font-size:clamp(56px,6.5vw,87px);font-weight:850;letter-spacing:-.044em;line-
 .spec{gap:8px;justify-content:center;font-variant-numeric:tabular-nums}
 .extras{margin-top:17px;gap:21px;color:#3a6251;font-size:14px}
 .extras>*{text-decoration:underline;min-height:32px;display:inline-flex;align-items:center}
-.qrSmall{display:none}
 #channel{max-width:405px;margin-top:16px;padding:9px 13px;font-size:15px;line-height:1.65;background:#ebf4d3;border-radius:10px}
 #notice{font-size:14px;min-height:22px;color:#27703e;margin-top:4px}
 #url{width:min(100%,430px);padding:10px;font-size:16px;color:inherit;background:white;border-radius:9px;border:1px solid var(--line)}
@@ -102,7 +101,7 @@ footer span{margin-right:auto}
   .actions{display:block;margin-top:24px}.actions.apple,.qr,.scanhint{display:none}
   .button{font-size:19px;min-height:58px;margin:0 0 10px}
   .spec{font-size:14px;gap:10px}.extras{margin-top:11px;gap:0;justify-content:space-around;font-size:14px}
-  .extras>*{min-height:40px}.qrSmall{display:inline-flex}#notice{text-align:center;margin:0}
+  .extras>*{min-height:40px}#notice{text-align:center;margin:0}
   .preview{margin:18px 0 0}.device{width:min(73.5%,280px);border-radius:36px;border-width:7px}
   .device img{border-radius:29px}.halo{width:105%}.graph{width:110%;left:-5%}
   .tabs{width:min(100%,375px)}.tabs button{flex:1;padding:9px 1px}

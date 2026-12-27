@@ -2,7 +2,7 @@
 
 用普通话记下日常收支，离线识别、分类和查账。
 
-**[安装与使用说明](https://ustinian-jt.github.io/xiaoai-ledger/)**　·　**[安卓 APK 直下](https://github.com/Ustinian-jt/xiaoai-ledger/releases/latest/download/XiaoAiLedger-arm64.apk)**　·　[版本记录](https://github.com/Ustinian-jt/xiaoai-ledger/releases)
+**[安装与使用说明](https://ustinian-jt.github.io/xiaoai-ledger/)**　·　**[安卓 APK 直下](https://github.com/Ustinian-jt/xiaoai-ledger/releases/latest/download/XiaoAiLedger-arm64.apk)**　·　[分享海报](https://ustinian-jt.github.io/xiaoai-ledger/share.png)　·　[版本记录](https://github.com/Ustinian-jt/xiaoai-ledger/releases)
 
 <img src="download.png" width="236" alt="扫码下载 Android 版小爱账本">
 
