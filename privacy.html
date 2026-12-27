@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#faf9f1">
+  <title>小爱账本 · 数据与隐私说明</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <nav class="wrap">
+    <a href="./" class="brand"><img width="46" height="46" src="icon.png" alt="">小爱账本</a>
+    <a href="./">返回下载页</a>
+  </nav>
+  <main class="wrap read">
+    <p class="eyebrow">Android 体验版 1.0.0</p>
+    <h1>数据与隐私说明</h1>
+    <p>这份说明适用于由 <a href="https://github.com/Ustinian-jt/xiaoai-ledger/releases">Ustinian-jt 在 GitHub 发布的体验版</a>及本下载页。此版本通过网页直接提供，尚未在手机应用市场上架。</p>
+    <h2>打开网页和下载文件</h2>
+    <p>本站使用 GitHub Pages 托管，安装包由 GitHub Releases 提供。页面无广告、第三方统计或登录表单。仅在点击「复制下载链接」时才尝试把下载地址写入剪贴板。GitHub 会出于安全目的记录访客 IP 等信息，可查看 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 说明</a>和 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</p>
+    <h2>语音和账目</h2>
+    <p>本版安卓安装包不申请网络权限。记账、查账和语音转写在手机上完成，应用不会向开发者发送你的账目和录音。首次主动开启语音时会请求麦克风权限，每次最多录制 30 秒，不建立录音档案或独立的转写历史。保存的账目中会保留识别出的相关文字。</p>
+    <p>可以在系统设置里撤回麦克风权限，继续使用键盘或表单。请勿把密码、证件或银行卡号存入备注。语音可能识别出错，请核对金额和日期。</p>
+    <h2>存储、导出和删除</h2>
+    <p>应用在本机保存偏好设置和账本信息，包括编号、名称、分类、金额、时间、类型、备注和退款关联。数据库存放在应用私有目录，未另行加密。导出的 JSON 也没有加密。请设置锁屏密码，妥善保管备份。</p>
+    <p>点击账目可修改或删除。清除应用数据或卸载会移除本机应用内数据。外部备份和你选取的原文件需要另行管理和删除。换机、清除数据或卸载前，请先导出需要保留的账本。</p>
+    <p>通过系统文件选择器导入录音、账本或模型包时，应用读取所选文件，处理后尝试清理导入缓存。主动选用云盘、第三方输入法或系统云服务时，相关服务会按自身规则处理数据。</p>
+    <h2>组件与语音模型</h2>
+    <p>使用 record 录音、sherpa-onnx 在本机识别、sqflite 和 path_provider 存储数据、file_picker 选择和保存文件。内置模型为 FunAudioLLM 团队 / Alibaba Group 的 <a href="https://huggingface.co/FunAudioLLM/SenseVoiceSmall">SenseVoiceSmall</a>，采用 csukuangfj 提供的 INT8 量化包，遵循 <a href="https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE">FunASR 模型许可</a>。其他模型和开源许可可在应用设置查看。</p>
+    <h2>问题反馈</h2>
+    <p>在应用「设置 → 联系与反馈」中可复制客服邮箱，提出问题、投诉或隐私请求。应用不会自动发送邮件。若主动来信，发件地址和邮件内容仅用于处理反馈，完成后会删除，法律另有要求的除外。请勿提供账本、录音或身份证明。</p>
+    <p>本应用不专门面向儿童。未满十四周岁的用户请在监护人同意和指导下使用，反馈中不要包含儿童个人信息。</p>
+    <p><a href="./">← 返回小爱账本下载页</a></p>
+  </main>
+  <footer class="wrap"><span>小爱账本 · 个人体验版</span><a href="./#install">安装帮助</a><a href="https://github.com/Ustinian-jt/xiaoai-ledger/releases">历史版本 ↗</a></footer>
+</body>
+</html>

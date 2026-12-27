@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#faf9f1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="小爱账本安卓体验版。用普通话记收支、补记和查账。内置语音模型，安装后离线可用。">
+  <meta property="og:title" content="小爱账本 · 说一句，记一笔">
+  <meta property="og:description" content="本地语音记账，打开下载 Android 体验版">
+  <meta property="og:image" content="https://ustinian-jt.github.io/xiaoai-ledger/icon.png">
+  <meta property="og:url" content="https://ustinian-jt.github.io/xiaoai-ledger/">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+  <title>小爱账本 · Android 体验版下载</title>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <nav class="wrap">
+    <a href="./" class="brand"><img width="46" height="46" src="icon.png" alt="">小爱账本</a>
+    <div class="navlinks"><a href="#install">安装帮助</a><a href="https://github.com/Ustinian-jt/xiaoai-ledger/releases/tag/v1.0.0">版本说明 <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main>
+    <section class="wrap hero" aria-labelledby="title">
+      <div class="copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>手机本地识别<span class="dot">·</span>离线可用</p>
+        <h1 id="title">说一句，<br>记好<span class="mark">每一笔<svg aria-hidden="true" viewBox="0 0 200 23" preserveAspectRatio="none"><path d="M5 17Q81 0 194 9" fill="none" stroke="#baf455" stroke-width="10" stroke-linecap="round"/></svg></span>。</h1>
+        <p class="lead">“我今天买苹果花了十五块。”<br>小爱账本会把它记为今天的水果支出，<b>15 元</b>。</p>
+        <p id="channel" hidden></p>
+        <div class="actions">
+          <a class="qr" href="download.png" aria-label="放大查看安卓直下二维码"><img src="download.png" width="177" height="177" alt="安卓 APK 扫码下载"></a>
+          <div id="download">
+            <p class="scanhint">手机扫码，或直接下载</p>
+            <a class="button" id="apk" href="https://github.com/Ustinian-jt/xiaoai-ledger/releases/latest/download/XiaoAiLedger-arm64.apk" type="application/vnd.android.package-archive">
+              <svg aria-hidden="true" viewBox="0 0 24 24" height="23" width="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>
+              下载安卓体验版
+            </a>
+            <div class="spec">1.0.0<span>·</span>ARM64<span>·</span>289.3 MB</div>
+          </div>
+        </div>
+        <div class="extras">
+          <button type="button" id="copy" hidden>复制下载链接</button>
+          <a class="qrSmall" href="download.png">查看二维码</a>
+          <a href="#install">安装遇到问题？</a>
+        </div>
+        <div id="notice" role="status"></div>
+        <input id="url" aria-label="安卓下载链接" readonly hidden>
+      </div>
+      <div class="preview" aria-label="应用界面预览">
+        <div class="halo" aria-hidden="true"></div>
+        <svg class="graph" aria-hidden="true" viewBox="0 0 680 420" fill="none" stroke-width="3">
+          <path d="M0 320L81 285L163 297L235 219L344 236L431 176L508 182L584 86L656 61" stroke="#87bd53"/>
+          <g fill="#fbfff0" stroke="#4a8e54"><circle cx="81" cy="285" r="7"/><circle cx="163" cy="297" r="7"/><circle cx="508" cy="182" r="7"/><circle cx="584" cy="86" r="7"/><circle cx="656" cy="61" r="7"/></g>
+        </svg>
+        <div class="device">
+          <img id="screen" src="ledger.png" width="1080" height="1920" alt="小爱账本每日账本，演示账目">
+        </div>
+        <div class="tabs" aria-label="切换示例截图" hidden>
+          <button aria-pressed="true" data-view="ledger">账本</button>
+          <button aria-pressed="false" data-view="review">核对</button>
+          <button aria-pressed="false" data-view="calendar">日历</button>
+          <button aria-pressed="false" data-view="stats">统计</button>
+          <button aria-pressed="false" data-view="lookup">查账</button>
+        </div>
+        <span class="caption">应用实截 · 示例数据</span>
+      </div>
+    </section>
+    <section class="help" id="install">
+      <div class="wrap bottom">
+        <div>
+          <h2>开始记账</h2>
+          <p class="sub">Android 7.0 及以上的 64 位 ARM 手机<br>建议预留至少 1 GB 可用空间</p>
+        </div>
+        <div class="instructions">
+          <details open><summary>怎么下载和安装？</summary>
+            <p>用手机相机扫码，或点击上方下载按钮。文件约 289.3 MB，建议使用 Wi-Fi。下载后打开 <code>XiaoAiLedger-arm64.apk</code>，核对来源、应用名称和版本，再按系统提示确认安装。若需授权，请只临时允许可信浏览器或文件管理器，完成后收回授权。</p>
+            <p>已安装同签名的「随口记」体验版？先在设置中导出备份，再直接覆盖安装。若签名冲突，请保留旧应用，先核对版本和来源。</p>
+          </details>
+          <details><summary>微信里点了没有反应怎么办？</summary>
+            <p>在右上角菜单选择「在浏览器打开」，或复制下载链接，粘贴到手机系统浏览器。安装包托管在 GitHub，网络环境会影响访问速度。也可以从<a href="https://github.com/Ustinian-jt/xiaoai-ledger/releases/tag/v1.0.0">版本页</a>选择后缀为 .apk 的附件，或在电脑下载后用数据线传到手机。</p>
+          </details>
+          <details><summary>第一笔怎么记？</summary>
+            <p>等模型准备完成，点「说一笔」，同意使用麦克风。看到「正在听」后说“我今天买苹果花了十五块”，停顿约两秒。默认自动保存用途明确且不超过 200 元的单笔支出，连续重复、多笔或不确定的内容会先请你核对。</p>
+            <p>语音可能有误或超时，试用时建议用示例账目，检查金额和日期。可点回执撤销，或在设置里关闭自动保存。不方便说话时，点键盘也能记。</p>
+          </details>
+          <details><summary>账本保存在什么地方？</summary>
+            <p>应用无需登录，语音识别在本机完成。账目保存在应用私有目录，数据库未单独加密，导出文件也是明文。请设置锁屏密码，在换机、清除数据或卸载前备份到可信位置。</p>
+            <p>打开「设置 → 联系与反馈」可复制客服邮箱。请勿发送真实账单、录音或身份资料。更多信息见<a href="privacy.html">数据与隐私说明</a>。</p>
+          </details>
+          <details id="verify"><summary>如何核对安装包？</summary>
+            <p>当前公开的是 Android 体验版 1.0.0，版本码 2004，完成了模拟器测试，尚待实体手机验证。iPhone 无法安装 APK，目前没有开放 iOS 下载。</p>
+            <p>包名 <code>app.suikou.suikouji</code><br><a href="https://github.com/Ustinian-jt/xiaoai-ledger/releases/download/v1.0.0/XiaoAiLedger-arm64.apk">下载指定版本 1.0.0</a>　<a href="https://github.com/Ustinian-jt/xiaoai-ledger/releases/download/v1.0.0/SHA256SUMS.txt">获取校验文件</a></p>
+            <p>1.0.0 文件 SHA-256<code class="hash">2d242d6ed11c0e42e114d6fe0bc476eb0c29b510631211636b7127d1c2cc0faf</code></p>
+            <p>签名证书 SHA-256<code class="hash">722b1b7298d824d3d3edb273ecb56aab4c92e5fe75f49427cef9db59f26c1cc2</code></p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>小爱账本 · 个人体验版</span><a href="privacy.html">数据与隐私说明</a><a href="https://github.com/Ustinian-jt/xiaoai-ledger/releases">历史版本 ↗</a></footer>
+</body>
+</html>
